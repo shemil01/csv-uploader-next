@@ -9,7 +9,7 @@ export const startBulkJob = async (data, jwt, uploadSessionId) => {
       headers: {
         Authorization: `Bearer ${jwt}`,
       },
-    }
+    } 
   );
 
   return res.data;
